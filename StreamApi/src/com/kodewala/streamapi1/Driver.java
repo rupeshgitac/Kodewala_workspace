@@ -22,7 +22,7 @@ public class Driver {
 		
 		long total = input.stream().filter(n -> n % 2 == 0).map(n -> n *5).count();
 		
-		System.out.println("Total length: "+total);
+		System.out.println("Total length: " + total);
 
 	}
 }

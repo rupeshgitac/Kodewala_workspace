@@ -14,7 +14,7 @@ public class FindNthNonRepeatingCharacter {
 						      .findFirst() // Returns the first non-repeating character as Optional<Character>
 						      .get(); // Extracts the Character value from Optional
 	 
-	   System.out.println("First non-repeating character: " + output1);
+	   System.out.println("First non-repeating character: " + output1); // Prints first non-repeating character (u)
 
 	   // Task 2: Find the second non-repeating character from the given String using Stream API.
 	   

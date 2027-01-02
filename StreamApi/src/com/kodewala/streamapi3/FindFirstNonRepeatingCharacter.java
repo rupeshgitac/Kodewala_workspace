@@ -2,7 +2,7 @@ package com.kodewala.streamapi3;
 
 public class FindFirstNonRepeatingCharacter {
 
-	// Task: find first non repeating character
+	// Task: find first non-repeating character
 	public static void main(String[] args) {
 
 		String str = "swiss";

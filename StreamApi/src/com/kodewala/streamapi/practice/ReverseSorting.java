@@ -13,7 +13,7 @@ public class ReverseSorting {
 
 		List<Integer> reverseSortedNumbers = list.stream().sorted(Comparator.reverseOrder()).collect(Collectors.toList());
 		
-		System.out.println(reverseSortedNumbers); // sorting in ascending order(natural order)
+		System.out.println(reverseSortedNumbers); // sorting in descending order
 
 	}
 
